@@ -45,4 +45,24 @@
 5. 잘 안된다 싶으면 로그 확인
 * docker logs -f jenkins
 
+### Web 접근 후 초기 설정
+1. Docker에서 생성한 URL로 접속
+2. 초기 비밀번호 확인 후 페이지 접속 
+* docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+* 거기서 나오는 문자 긁어서 붙여넣기
+3. 초기 설치
+* Install suggested plugins 클릭하여 설치
+* (왼쪽의 "추천 플러그인 설치" 버튼을 수행하면 초기에 요구하는 기본 플러그인들을 설치, 아니면 필요한 플러그인만 선택하여 설치하고자 할 때는 오른쪽 버튼 클릭하여
+  알아서 입맛에 맞게 선택 후 설치)
+4. 초기 관리자 등록
+5. URL 등록
+
+
+
+
+
+
+
+
+
 
