@@ -9,7 +9,7 @@
 ### 사전 세팅 사항
 
 1. Ubuntu 내에 git이라는 이름의 계정 생성
-> sudo adduser git
+* sudo adduser git
 2. 폴더 생성 후 접근
 >  mkdir -p /home/git/data/jenkins/ssl
 > cd /home/git/data/jenkins/ssl
