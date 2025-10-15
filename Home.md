@@ -20,6 +20,14 @@
 * sudo chown -R 1000:1000 /home/git/data/jenkins/data
 * sudo chown -R 1000:1000 /home/git/data/jenkins/ssl
 
+### docker compose 파일 수정 인자
+* PC의 환경을 확인하여 다음과 같은 인자 수정
+* hostname: PC IP
+* httpsKeyStorePassword: 위에서 생성한 keytool용 인증서와 같은 비밀번호 
+* shm_size: 컨테이너 크기
+* 
+
+
 ### Docker 실행
 0. 실행 전 포트 확인
 * sudo netstat -tlnp | grep :7643
