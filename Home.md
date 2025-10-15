@@ -1,3 +1,10 @@
+### 공식 이미지 사용법
+* Jenkins Dockerfile
+* Docker 공식 이미지 풀: docker pull jenkins/jenkins:lts
+* Docker Hub: https://hub.docker.com/r/jenkins/jenkins
+* Docker run
+* docker run -d -p 8080:8080 -p 50000:50000 --name jenkins -v jenkins_home:/var/jenkins_home -v /var/run/docker.sock:/var/run/docker.sock jenkins/jenkins:lts
+
 
 ### 사전 세팅 사항
 
@@ -13,11 +20,18 @@
 * sudo chown -R 1000:1000 /home/git/data/jenkins/data
 * sudo chown -R 1000:1000 /home/git/data/jenkins/ssl
 
-### 사용법
-* Jenkins Dockerfile
-* Docker 공식 이미지 풀: docker pull jenkins/jenkins:lts
-* Docker Hub: https://hub.docker.com/r/jenkins/jenkins
-* Docker run
-* docker run -d -p 8080:8080 -p 50000:50000 --name jenkins -v jenkins_home:/var/jenkins_home -v /var/run/docker.sock:/var/run/docker.sock jenkins/jenkins:lts
+### Docker 실행
+0. 실행 전 포트 확인
+* sudo netstat -tlnp | grep :7643
+* sudo netstat -tlnp | grep :7650
+
+1. 백그라운드 실행 
+* docker-compose up -d
+2. 컨테이너 시작
+* docker start jenkins
+3. 컨테이너 중지
+* docker stop jenkins
+4. 컨테이너 삭제
+* docker-compose down
 
 
