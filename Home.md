@@ -12,12 +12,14 @@
 > sudo adduser git
 2. 폴더 생성 후 접근
 >  mkdir -p /home/git/data/jenkins/ssl
+
 > cd /home/git/data/jenkins/ssl
 3. Self sign 인증서 생성
 > keytool -genkeypair -alias jenkins -keyalg RSA -keystore jenkins_keystore.p12 -storetype PKCS12 -storepass jenkins1234 -keypass jenkins1234 -validity 3650 -keysize 2048 -dname "CN=192.168.0.12, OU=Dev, O=Company, L=Seoul, ST=your_state, C=KR"
 (만약 실패 시에 jdk 설치 필요: sudo apt install -y openjdk-17-jre-headless)
 4. 권한 허용
 > sudo chown -R 1000:1000 /home/git/data/jenkins/data
+
 > sudo chown -R 1000:1000 /home/git/data/jenkins/ssl
 
 ### docker compose 파일 수정 인자
