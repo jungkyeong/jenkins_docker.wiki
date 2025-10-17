@@ -61,7 +61,9 @@
 ### Jenkins의 Docker 권한 열어주기
 * Docker 연결 필요 시 Jenkins의 Docker 소캣 바인딩 권한을 열어줘야 함 
 > docker exec -u root -it jenkins bash
+
 > chmod 666 /var/run/docker.sock
+
 > exit
 
 
