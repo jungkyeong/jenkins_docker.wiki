@@ -41,7 +41,7 @@
 3. 컨테이너 중지
 > docker stop jenkins
 4. 컨테이너 삭제
-> docker-compose down
+> sudo docker compose down -v
 
 5. 잘 안된다 싶으면 로그 확인
 > docker logs -f jenkins
