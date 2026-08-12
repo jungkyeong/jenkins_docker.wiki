@@ -53,7 +53,18 @@ Version: 3.9.x 선택
 - 또는 Generic Webhook Trigger 사용
 - [skip ci] 포함 커밋 무시 설정 필요
 
-## 3. ArgoCD 설정
+## 3. Gitlab에서 Webhook 등록
+1. GitLab → kds/kds-lite 프로젝트 → Settings → Webhooks
+추가:
+URL: http://192.168.5.10:30643/project/kds-lite
+Trigger:
+✓ Push events
+✓ Merge request events
+SSL verification: 내부망이면 비활성화
+Add webhook
+등록 후 Test → Push events 눌러서 연결 확인하면 됩니다.
+
+## 4. ArgoCD 설정
 1. Auto-Sync 켜기
 - UI에서
 ```
