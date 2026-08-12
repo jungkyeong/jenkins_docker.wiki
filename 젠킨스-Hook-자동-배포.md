@@ -18,6 +18,22 @@ Jenkinsfile에서 사용하는 이름과 일치해야 함:
 ```
 Maven: Maven-3.9
 NodeJS: NodeJS-20
+
+설치 방법
+Manage Jenkins → Plugins → Available plugins 에서 검색:
+
+NodeJS Plugin
+
+검색: NodeJS
+설치 후 Manage Jenkins → Tools → NodeJS installations 추가
+Name: NodeJS-20
+Version: 20.x 선택
+Maven Integration Plugin
+
+검색: Maven Integration
+설치 후 Manage Jenkins → Tools → Maven installations 추가
+Name: Maven-3.9
+Version: 3.9.x 선택
 ```
 
 1. 새 Pipeline Job 생성
